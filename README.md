@@ -1,7 +1,7 @@
 # Signal or Seed Noise? Noise-Calibrated Auditing of Explanation Stability in Deep Demand Forecasting under Regime Shifts
 
 Code accompanying the manuscript submitted to Knowledge-Based Systems.
-Authors: K. Yamuna Devi, Rahul Mishra, T. Prathyusha.
+Authors: K. Yamuna Devi, Rahul Mishra, T. Pratyusha.
 
 ## What this code does
 1. Trains five deep forecasters (LSTM, TCN, Transformer, N-BEATS, PatchTST; seeds 42-46) on daily demand windows (28 input days -> 7-day horizon) for three sectors.
