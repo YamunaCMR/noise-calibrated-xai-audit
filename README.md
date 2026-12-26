@@ -1,6 +1,6 @@
 # Signal or Seed Noise? Noise-Calibrated Auditing of Explanation Stability in Deep Demand Forecasting under Regime Shifts
 
-Code accompanying the manuscript submitted to Knowledge-Based Systems.
+Code accompanying the manuscript currently under review.
 Authors: K. Yamuna Devi, Rahul Mishra, T. Pratyusha.
 
 ## What this code does
