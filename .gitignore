@@ -1,0 +1,7 @@
+Data/
+Results/
+__pycache__/
+*.npy
+*.npz
+*.pt
+*.csv
